@@ -133,6 +133,15 @@
                 </table>
             </div>
         </section>
+
+        <section class="page" aria-labelledby="deadlock-title">
+            <p class="page-number" data-i18n="page5Number">Page 5</p>
+            <h2 id="deadlock-title" data-i18n="deadlockTitle">Deadlocks</h2>
+            <p data-i18n="deadlockBody1">As in ordinary Klondike, Hana Klo can produce patterns that cannot be cleared, known as deadlocks.</p>
+            <p data-i18n="deadlockBody2">Specifically, the game cannot be cleared when all four cards of month n are in Rows, and all four cards of month n-1 are face-down cards underneath them.</p>
+            <p data-i18n="deadlockBody3">When playing with physical cards, you can treat the game as successful once you determine that it is deadlocked.</p>
+            <p data-i18n="deadlockBody4">When implementing a digital game, it is recommended to avoid deadlocks algorithmically, for example by reshuffling.</p>
+        </section>
     </main>
 
     <script>
@@ -182,7 +191,13 @@
                 klondikeRowRule: "Must alternate colors",
                 diffSlotRule: "Slot storage rule",
                 hanaSlotRule: "Store January to December",
-                klondikeSlotRule: "Store 1 to 13 by suit"
+                klondikeSlotRule: "Store 1 to 13 by suit",
+                page5Number: "Page 5",
+                deadlockTitle: "Deadlocks",
+                deadlockBody1: "As in ordinary Klondike, Hana Klo can produce patterns that cannot be cleared, known as deadlocks.",
+                deadlockBody2: "Specifically, the game cannot be cleared when all four cards of month n are in Rows, and all four cards of month n-1 are face-down cards underneath them.",
+                deadlockBody3: "When playing with physical cards, you can treat the game as successful once you determine that it is deadlocked.",
+                deadlockBody4: "When implementing a digital game, it is recommended to avoid deadlocks algorithmically, for example by reshuffling."
             },
             ja: {
                 documentTitle: "Hana Klo - 花札クロンダイクソリティア ルールブック",
@@ -229,7 +244,13 @@
                 klondikeRowRule: "赤と黒を交互に重ねる",
                 diffSlotRule: "Slots の格納ルール",
                 hanaSlotRule: "1月〜12月を格納",
-                klondikeSlotRule: "スーツ毎に1〜13を格納"
+                klondikeSlotRule: "スーツ毎に1〜13を格納",
+                page5Number: "5ページ",
+                deadlockTitle: "デッドロック",
+                deadlockBody1: "通常のクロンダイクと同様、Hana Klo でもクリア不可能なパターン（デッドロック）が存在します。",
+                deadlockBody2: "具体的には、Rows に n 月が4枚あり、その下の裏返しのカードに n-1 月が4枚あるパターンはクリアできません。",
+                deadlockBody3: "アナログでプレイされる場合、デッドロックであることをつきとめた時点でゲーム成功と判断できます。",
+                deadlockBody4: "デジタルゲームで実装される場合、デッドロックはアルゴリズムによる回避（再シャッフル）などを推奨します。"
             }
         };
 
