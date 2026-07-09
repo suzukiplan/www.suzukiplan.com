@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hana Klo - Hanafuda Klondike Solitaire Rulebook</title>
+    <meta name="description" content="Rulebook for Hana Klo - Hanafuda Klondike Solitaire." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.suzukiplan.com/hanaklo/" />
+    <meta property="og:title" content="Hana Klo - Hanafuda Klondike Solitaire Rulebook" />
+    <meta property="og:description" content="Learn the rules of Hana Klo, a Klondike-style solitaire game played with hanafuda cards." />
+    <meta property="og:image" content="https://www.suzukiplan.com/hanaklo/covert.png" />
+    <meta property="og:image:alt" content="Hana Klo - Hanafuda Klondike Solitaire" />
+    <meta property="og:image:width" content="800" />
+    <meta property="og:image:height" content="450" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Hana Klo - Hanafuda Klondike Solitaire Rulebook" />
+    <meta name="twitter:description" content="Learn the rules of Hana Klo, a Klondike-style solitaire game played with hanafuda cards." />
+    <meta name="twitter:image" content="https://www.suzukiplan.com/hanaklo/covert.png" />
+    <meta name="twitter:image:alt" content="Hana Klo - Hanafuda Klondike Solitaire" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="hero">
+        <div class="hero__inner">
+            <p class="eyebrow" data-i18n="eyebrow">Rulebook</p>
+            <h1>Hana Klo</h1>
+            <p class="subtitle">Hanafuda Klondike Solitaire</p>
+            <nav class="language-switcher" aria-label="Language">
+                <a href="?lang=en" data-lang-link="en">English</a>
+                <a href="?lang=ja" data-lang-link="ja">日本語</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="rulebook">
+        <section class="page page--intro" aria-labelledby="about-title">
+            <div class="page__body">
+                <p class="page-number" data-i18n="page1Number">Page 1</p>
+                <h2 id="about-title" data-i18n="aboutTitle">About Hana Klo</h2>
+                <p data-i18n="aboutBody1">Hana Klo (Hanafuda Klondike) is a solitaire card game played with hanafuda cards.</p>
+                <p data-i18n="aboutBody2">Like Klondike, it consists of Rows, a Deck, Opened cards, and Slots.</p>
+                <p data-i18n="aboutBody3">Clear the game by filling all Slots with cards from January to December.</p>
+            </div>
+            <figure class="figure">
+                <img src="fig1.png" alt="" data-i18n-attr="alt:fig1Alt" />
+                <figcaption data-i18n="fig1Caption">Main play areas</figcaption>
+            </figure>
+        </section>
+
+        <section class="page" aria-labelledby="terminology-title">
+            <p class="page-number" data-i18n="page2Number">Page 2</p>
+            <h2 id="terminology-title" data-i18n="terminologyTitle">Terminology</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col" data-i18n="termName">Name</th>
+                            <th scope="col" data-i18n="termDescription">Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row" data-i18n="rowsName">Rows</th>
+                            <td data-i18n="rowsDescription" data-i18n-attr="data-mobile-label:termDescription">Seven columns containing 1, 2, ... 7 cards from left to right. The top card in each column is face up.</td>
+                        </tr>
+                        <tr>
+                            <th scope="row" data-i18n="deckName">Deck</th>
+                            <td data-i18n="deckDescription" data-i18n-attr="data-mobile-label:termDescription">The face-down draw pile in the upper-right corner.</td>
+                        </tr>
+                        <tr>
+                            <th scope="row" data-i18n="openedName">Opened</th>
+                            <td data-i18n="openedDescription" data-i18n-attr="data-mobile-label:termDescription">Cards drawn from the Deck.</td>
+                        </tr>
+                        <tr>
+                            <th scope="row" data-i18n="slotsName">Slots</th>
+                            <td data-i18n="slotsDescription" data-i18n-attr="data-mobile-label:termDescription">The card slots in the upper-left corner. Fill them with cards from January to December in order to win.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="page page--split" aria-labelledby="stacking-title">
+            <div class="page__body">
+                <p class="page-number" data-i18n="page3Number">Page 3</p>
+                <h2 id="stacking-title" data-i18n="stackingTitle">Row Stacking Rules</h2>
+                <p data-i18n="stackingBody1">You can place a card from another Row or from Opened onto a face-up Row card if it is one month lower.</p>
+                <p data-i18n="stackingBody2">However, cards of the same card type cannot be stacked.</p>
+            </div>
+            <figure class="figure">
+                <img src="fig2.png" alt="" data-i18n-attr="alt:fig2Alt" />
+                <figcaption data-i18n="fig2Caption">Valid and invalid row stacking examples</figcaption>
+            </figure>
+        </section>
+
+        <section class="page" aria-labelledby="differences-title">
+            <p class="page-number" data-i18n="page4Number">Page 4</p>
+            <h2 id="differences-title" data-i18n="differencesTitle">Differences from Klondike</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th scope="col" data-i18n="diffItem">Item</th>
+                            <th scope="col">Hana Klo</th>
+                            <th scope="col">Klondike</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row" data-i18n="diffCards">Cards</th>
+                            <td data-i18n="hanaCards" data-i18n-attr="data-mobile-label:hanaKloColumn">48 cards (12 months x 4)</td>
+                            <td data-i18n="klondikeCards" data-i18n-attr="data-mobile-label:klondikeColumn">52 cards (13 ranks x 4 suits)</td>
+                        </tr>
+                        <tr>
+                            <th scope="row" data-i18n="diffCardTypes">Card types</th>
+                            <td data-i18n="hanaTypes" data-i18n-attr="data-mobile-label:hanaKloColumn">Kasu (25), Ribbons (9), Animals (9), Lights (5)</td>
+                            <td data-i18n="klondikeTypes" data-i18n-attr="data-mobile-label:klondikeColumn">Spades, Clubs, Diamonds, Hearts</td>
+                        </tr>
+                        <tr>
+                            <th scope="row" data-i18n="diffRowRule">Row stacking rule</th>
+                            <td data-i18n="hanaRowRule" data-i18n-attr="data-mobile-label:hanaKloColumn">Cannot stack the same card type</td>
+                            <td data-i18n="klondikeRowRule" data-i18n-attr="data-mobile-label:klondikeColumn">Must alternate colors</td>
+                        </tr>
+                        <tr>
+                            <th scope="row" data-i18n="diffSlotRule">Slot storage rule</th>
+                            <td data-i18n="hanaSlotRule" data-i18n-attr="data-mobile-label:hanaKloColumn">Store January to December</td>
+                            <td data-i18n="klondikeSlotRule" data-i18n-attr="data-mobile-label:klondikeColumn">Store 1 to 13 by suit</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        const translations = {
+            en: {
+                documentTitle: "Hana Klo - Hanafuda Klondike Solitaire Rulebook",
+                documentDescription: "Rulebook for Hana Klo - Hanafuda Klondike Solitaire.",
+                eyebrow: "Rulebook",
+                page1Number: "Page 1",
+                aboutTitle: "About Hana Klo",
+                aboutBody1: "Hana Klo (Hanafuda Klondike) is a solitaire card game played with hanafuda cards.",
+                aboutBody2: "Like Klondike, it consists of Rows, a Deck, Opened cards, and Slots.",
+                aboutBody3: "Clear the game by filling all Slots with cards from January to December.",
+                fig1Alt: "Hana Klo game screen showing Slots, Rows, Deck, and Opened cards.",
+                fig1Caption: "Main play areas",
+                page2Number: "Page 2",
+                terminologyTitle: "Terminology",
+                termName: "Name",
+                termDescription: "Description",
+                rowsName: "Rows",
+                rowsDescription: "Seven columns containing 1, 2, ... 7 cards from left to right. The top card in each column is face up.",
+                deckName: "Deck",
+                deckDescription: "The face-down draw pile in the upper-right corner.",
+                openedName: "Opened",
+                openedDescription: "Cards drawn from the Deck.",
+                slotsName: "Slots",
+                slotsDescription: "The card slots in the upper-left corner. Fill them with cards from January to December in order to win.",
+                page3Number: "Page 3",
+                stackingTitle: "Row Stacking Rules",
+                stackingBody1: "You can place a card from another Row or from Opened onto a face-up Row card if it is one month lower.",
+                stackingBody2: "However, cards of the same card type cannot be stacked.",
+                fig2Alt: "Card stacking examples comparing allowed and disallowed moves.",
+                fig2Caption: "Valid and invalid row stacking examples",
+                page4Number: "Page 4",
+                differencesTitle: "Differences from Klondike",
+                diffItem: "Item",
+                hanaKloColumn: "Hana Klo",
+                klondikeColumn: "Klondike",
+                diffCards: "Cards",
+                hanaCards: "48 cards (12 months x 4)",
+                klondikeCards: "52 cards (13 ranks x 4 suits)",
+                diffCardTypes: "Card types",
+                hanaTypes: "Kasu (25), Ribbons (9), Animals (9), Lights (5)",
+                klondikeTypes: "Spades, Clubs, Diamonds, Hearts",
+                diffRowRule: "Row stacking rule",
+                hanaRowRule: "Cannot stack the same card type",
+                klondikeRowRule: "Must alternate colors",
+                diffSlotRule: "Slot storage rule",
+                hanaSlotRule: "Store January to December",
+                klondikeSlotRule: "Store 1 to 13 by suit"
+            },
+            ja: {
+                documentTitle: "Hana Klo - 花札クロンダイクソリティア ルールブック",
+                documentDescription: "Hana Klo - 花札クロンダイクソリティアのルールブックです。",
+                eyebrow: "ルールブック",
+                page1Number: "1ページ",
+                aboutTitle: "Hana Klo について",
+                aboutBody1: "Hana Klo（花札クロンダイク）は、花札で遊ぶソリティアカードゲームです。",
+                aboutBody2: "クロンダイクと同じように、Rows、Deck、Opened、Slots で構成されています。",
+                aboutBody3: "1月から12月までの札をすべて Slots に並べるとゲームクリアです。",
+                fig1Alt: "Slots、Rows、Deck、Opened が表示された Hana Klo のゲーム画面。",
+                fig1Caption: "主なプレイエリア",
+                page2Number: "2ページ",
+                terminologyTitle: "用語",
+                termName: "名称",
+                termDescription: "説明",
+                rowsName: "Rows",
+                rowsDescription: "左から順に1枚、2枚、...7枚の札が置かれた7列です。各列の一番上の札は表向きです。",
+                deckName: "Deck",
+                deckDescription: "画面右上にある裏向きの山札です。",
+                openedName: "Opened",
+                openedDescription: "Deck からめくった札です。",
+                slotsName: "Slots",
+                slotsDescription: "画面左上にある札置き場です。1月から12月まで順番に札を置くと勝利です。",
+                page3Number: "3ページ",
+                stackingTitle: "Rows の積み重ねルール",
+                stackingBody1: "他の Row または Opened にある札は、表向きの Row の札より1か月小さい場合、その札の上に置けます。",
+                stackingBody2: "ただし、同じ札種の札を重ねることはできません。",
+                fig2Alt: "置ける札と置けない札を比較した積み重ね例。",
+                fig2Caption: "Rows での有効・無効な積み重ね例",
+                page4Number: "4ページ",
+                differencesTitle: "クロンダイクとの違い",
+                diffItem: "項目",
+                hanaKloColumn: "Hana Klo",
+                klondikeColumn: "Klondike",
+                diffCards: "カード",
+                hanaCards: "48枚（12か月 x 4枚）",
+                klondikeCards: "52枚（13ランク x 4スート）",
+                diffCardTypes: "札種",
+                hanaTypes: "カス（25枚）、短冊（9枚）、タネ（9枚）、光（5枚）",
+                klondikeTypes: "スペード、クラブ、ダイヤ、ハート",
+                diffRowRule: "Rows の積み重ねルール",
+                hanaRowRule: "同じ札種は重ねられない",
+                klondikeRowRule: "赤と黒を交互に重ねる",
+                diffSlotRule: "Slots の格納ルール",
+                hanaSlotRule: "1月〜12月を格納",
+                klondikeSlotRule: "スーツ毎に1〜13を格納"
+            }
+        };
+
+        const params = new URLSearchParams(window.location.search);
+        const requestedLang = params.get("lang");
+        const browserLang = navigator.language && navigator.language.toLowerCase().startsWith("ja") ? "ja" : "en";
+        const lang = requestedLang === "ja" || requestedLang === "en" ? requestedLang : browserLang;
+        const dictionary = translations[lang];
+
+        document.documentElement.lang = lang;
+        document.title = dictionary.documentTitle;
+        document.querySelector('meta[name="description"]').setAttribute("content", dictionary.documentDescription);
+        document.querySelector('meta[property="og:title"]').setAttribute("content", dictionary.documentTitle);
+        document.querySelector('meta[property="og:description"]').setAttribute("content", dictionary.documentDescription);
+        document.querySelector('meta[name="twitter:title"]').setAttribute("content", dictionary.documentTitle);
+        document.querySelector('meta[name="twitter:description"]').setAttribute("content", dictionary.documentDescription);
+
+        document.querySelectorAll("[data-i18n]").forEach((element) => {
+            element.textContent = dictionary[element.dataset.i18n];
+        });
+
+        document.querySelectorAll("[data-i18n-attr]").forEach((element) => {
+            element.dataset.i18nAttr.split(",").forEach((pair) => {
+                const [attribute, key] = pair.split(":");
+                element.setAttribute(attribute, dictionary[key]);
+            });
+        });
+
+        document.querySelectorAll("[data-lang-link]").forEach((element) => {
+            element.setAttribute("aria-current", element.dataset.langLink === lang ? "page" : "false");
+        });
+    </script>
+</body>
+
+</html>
