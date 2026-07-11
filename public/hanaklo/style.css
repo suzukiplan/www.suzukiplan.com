@@ -154,6 +154,38 @@ h2 {
     max-width: 64rem;
 }
 
+.references {
+    margin: 30px 0 0;
+    padding: 0 4px;
+    color: var(--muted);
+}
+
+.references h2 {
+    margin-bottom: 8px;
+    color: var(--muted);
+    font-size: 1rem;
+}
+
+.reference-list {
+    display: grid;
+    gap: 4px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: .92rem;
+}
+
+.reference-list li {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.reference-list a {
+    color: var(--accent-dark);
+    text-underline-offset: 3px;
+}
+
 .figure {
     margin: 0;
 }
