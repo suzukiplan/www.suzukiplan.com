@@ -99,6 +99,13 @@
                 <p data-i18n="stackingBody1">You can place a card from another Row or from Opened onto a face-up Row
                     card if it is one month lower.</p>
                 <p data-i18n="stackingBody2">However, cards of the same card type cannot be stacked.</p>
+                <p data-i18n="stackingBody3">A correctly ordered sequence of face-up cards can be moved together to
+                    another Row. The card at the connection to the destination Row must also follow the Row stacking
+                    rules.</p>
+                <p data-i18n="stackingBody4">Only a December card can be placed in an empty Row. A correctly ordered
+                    sequence beginning with a December card can also be moved there.</p>
+                <p data-i18n="stackingBody5">When all face-up cards above a face-down card in a Row have been removed
+                    and that face-down card is exposed, turn it face up.</p>
             </div>
             <figure class="figure">
                 <img src="fig2.png" alt="" data-i18n-attr="alt:fig2Alt" />
@@ -106,8 +113,30 @@
             </figure>
         </section>
 
-        <section class="page" aria-labelledby="differences-title">
+        <section class="page" aria-labelledby="slots-title">
             <p class="page-number" data-i18n="page4Number">Page 4</p>
+            <h2 id="slots-title" data-i18n="slotsTitle">Slot Rules</h2>
+            <p data-i18n="slotsBody1">There are four Slots. Each Slot can be started with a January card.</p>
+            <p data-i18n="slotsBody2">In each Slot, cards can be placed in month order from January through December,
+                regardless of card type.</p>
+            <p data-i18n="slotsBody3">A card in a Slot can be moved back to a Row, but only one card can be moved at a
+                time. The card must follow the normal Row stacking rules at its destination.</p>
+        </section>
+
+        <section class="page" aria-labelledby="deck-play-title">
+            <p class="page-number" data-i18n="page5Number">Page 5</p>
+            <h2 id="deck-play-title" data-i18n="deckPlayTitle">Deck and Opened Variations</h2>
+            <p data-i18n="deckPlayBody1">How cards are drawn from the Deck is a variation chosen by the players or the
+                implementer. It is not fixed to a single method.</p>
+            <p data-i18n="deckPlayBody2">In physical play, all Deck cards may be turned face up. Other variations
+                include drawing one card at a time into Opened, or drawing groups of three, five, or another chosen
+                number.</p>
+            <p data-i18n="deckPlayBody3">In Hana Klo, drawing one card at a time is the most difficult variation. It
+                demands more memory because players must remember the order of previously drawn cards while playing.</p>
+        </section>
+
+        <section class="page" aria-labelledby="differences-title">
+            <p class="page-number" data-i18n="page6Number">Page 6</p>
             <h2 id="differences-title" data-i18n="differencesTitle">Differences from Klondike</h2>
             <div class="table-wrap">
                 <table>
@@ -153,8 +182,8 @@
         </section>
 
         <section class="page" aria-labelledby="deadlock-title">
-            <p class="page-number" data-i18n="page5Number">Page 5</p>
-            <h2 id="deadlock-title" data-i18n="deadlockTitle">Deadlocks</h2>
+            <p class="page-number" data-i18n="page7Number">Page 7</p>
+            <h2 id="deadlock-title" data-i18n="deadlockTitle">Deadlocks, Stalemates, and Undo</h2>
             <p data-i18n="deadlockBody1">As in ordinary Klondike, Hana Klo can produce patterns that cannot be cleared,
                 known as deadlocks.</p>
             <p data-i18n="deadlockBody2">Specifically, the game cannot be cleared when all four cards of month n are in
@@ -163,6 +192,14 @@
                 determine that it is deadlocked.</p>
             <p data-i18n="deadlockBody4">When implementing a digital game, it is recommended to avoid deadlocks
                 algorithmically, for example by reshuffling.</p>
+            <p data-i18n="deadlockBody5">A deadlock caused by the initial arrangement is different from a stalemate
+                caused by the player's sequence of moves.</p>
+            <p data-i18n="deadlockBody6">If the player's moves cause a stalemate, Undo is allowed. Undo reverses the
+                immediately preceding move, one move at a time, and can be used repeatedly until the necessary earlier
+                position is restored.</p>
+            <p data-i18n="deadlockBody7">Undo is also allowed in physical play. However, it is more difficult than in a
+                digital version because players must remember and reconstruct previous arrangements and moves
+                themselves.</p>
         </section>
 
         <section class="references" aria-labelledby="references-title">
@@ -178,6 +215,19 @@
                     <a href="https://store.steampowered.com/app/4161340/Battle_Hanafuda/" rel="noopener noreferrer"
                         target="_blank">Battle Hanafuda</a>
                 </li>
+            </ul>
+        </section>
+
+        <section class="references" aria-labelledby="revision-title">
+            <h2 id="revision-title" data-i18n="revisionTitle">Revision History</h2>
+            <p data-i18n="revisionVersion">update 2026.07.13</p>
+            <ul>
+                <li data-i18n="revisionItem1">Clarified the rules for Slots, Row sequences, empty Rows, and turning
+                    cards face up.</li>
+                <li data-i18n="revisionItem2">Added Deck and Opened variations and the difficulty of drawing one card
+                    at a time.</li>
+                <li data-i18n="revisionItem3">Distinguished initial-arrangement deadlocks from progress-based
+                    stalemates and added Undo.</li>
             </ul>
         </section>
     </main>
@@ -211,9 +261,22 @@
                 stackingTitle: "Row Stacking Rules",
                 stackingBody1: "You can place a card from another Row or from Opened onto a face-up Row card if it is one month lower.",
                 stackingBody2: "However, cards of the same card type cannot be stacked.",
+                stackingBody3: "A correctly ordered sequence of face-up cards can be moved together to another Row. The card at the connection to the destination Row must also follow the Row stacking rules.",
+                stackingBody4: "Only a December card can be placed in an empty Row. A correctly ordered sequence beginning with a December card can also be moved there.",
+                stackingBody5: "When all face-up cards above a face-down card in a Row have been removed and that face-down card is exposed, turn it face up.",
                 fig2Alt: "Card stacking examples comparing allowed and disallowed moves.",
                 fig2Caption: "Valid and invalid row stacking examples",
                 page4Number: "Page 4",
+                slotsTitle: "Slot Rules",
+                slotsBody1: "There are four Slots. Each Slot can be started with a January card.",
+                slotsBody2: "In each Slot, cards can be placed in month order from January through December, regardless of card type.",
+                slotsBody3: "A card in a Slot can be moved back to a Row, but only one card can be moved at a time. The card must follow the normal Row stacking rules at its destination.",
+                page5Number: "Page 5",
+                deckPlayTitle: "Deck and Opened Variations",
+                deckPlayBody1: "How cards are drawn from the Deck is a variation chosen by the players or the implementer. It is not fixed to a single method.",
+                deckPlayBody2: "In physical play, all Deck cards may be turned face up. Other variations include drawing one card at a time into Opened, or drawing groups of three, five, or another chosen number.",
+                deckPlayBody3: "In Hana Klo, drawing one card at a time is the most difficult variation. It demands more memory because players must remember the order of previously drawn cards while playing.",
+                page6Number: "Page 6",
                 differencesTitle: "Differences from Klondike",
                 diffItem: "Item",
                 hanaKloColumn: "Hana Klo",
@@ -230,15 +293,23 @@
                 diffSlotRule: "Slot storage rule",
                 hanaSlotRule: "Store January to December",
                 klondikeSlotRule: "Store 1 to 13 by suit",
-                page5Number: "Page 5",
-                deadlockTitle: "Deadlocks",
+                page7Number: "Page 7",
+                deadlockTitle: "Deadlocks, Stalemates, and Undo",
                 deadlockBody1: "As in ordinary Klondike, Hana Klo can produce patterns that cannot be cleared, known as deadlocks.",
                 deadlockBody2: "Specifically, the game cannot be cleared when all four cards of month n are in Rows, and all four cards of month n-1 are face-down cards underneath them.",
                 deadlockBody3: "When playing with physical cards, you can treat the game as successful once you determine that it is deadlocked.",
                 deadlockBody4: "When implementing a digital game, it is recommended to avoid deadlocks algorithmically, for example by reshuffling.",
+                deadlockBody5: "A deadlock caused by the initial arrangement is different from a stalemate caused by the player's sequence of moves.",
+                deadlockBody6: "If the player's moves cause a stalemate, Undo is allowed. Undo reverses the immediately preceding move, one move at a time, and can be used repeatedly until the necessary earlier position is restored.",
+                deadlockBody7: "Undo is also allowed in physical play. However, it is more difficult than in a digital version because players must remember and reconstruct previous arrangements and moves themselves.",
                 referencesTitle: "References",
                 demoVideoLabel: "Demonstration video",
-                implementationExampleLabel: "First known digital game implementation"
+                implementationExampleLabel: "First known digital game implementation",
+                revisionTitle: "Revision History",
+                revisionVersion: "update 2026.07.13",
+                revisionItem1: "Clarified the rules for Slots, Row sequences, empty Rows, and turning cards face up.",
+                revisionItem2: "Added Deck and Opened variations and the difficulty of drawing one card at a time.",
+                revisionItem3: "Distinguished initial-arrangement deadlocks from progress-based stalemates and added Undo."
             },
             ja: {
                 documentTitle: "Hana Klo - 花札クロンダイクソリティア ルールブック",
@@ -267,9 +338,22 @@
                 stackingTitle: "Rows の積み重ねルール",
                 stackingBody1: "他の Row または Opened にある札は、表向きの Row の札より1か月小さい場合、その札の上に置けます。",
                 stackingBody2: "ただし、同じ札種の札を重ねることはできません。",
+                stackingBody3: "Rows のルールに従って正しく並んでいる一連の表向き札は、まとまりのまま別の Row へ移動できます。移動するまとまりと移動先の Row との接続部分も、Rows の積み重ねルールを満たす必要があります。",
+                stackingBody4: "空の Row には12月の札だけを置けます。12月の札から始まり、Rows のルールに従って正しく並んでいる札のまとまりも移動できます。",
+                stackingBody5: "Row にある裏向き札の上から表向き札がすべてなくなり、その裏向き札が一番上に現れた時、その札を表向きにします。",
                 fig2Alt: "置ける札と置けない札を比較した積み重ね例。",
                 fig2Caption: "Rows での有効・無効な積み重ね例",
                 page4Number: "4ページ",
+                slotsTitle: "Slots のルール",
+                slotsBody1: "Slots は4列あります。各 Slot は1月の札から始められます。",
+                slotsBody2: "各 Slot には札種に関係なく、1月から12月まで月の順番に札を置けます。",
+                slotsBody3: "Slot に置いた札は Row へ戻せますが、一度に移動できるのは1枚だけです。移動する札は、移動先で通常の Rows の積み重ねルールを満たす必要があります。",
+                page5Number: "5ページ",
+                deckPlayTitle: "Deck と Opened のバリエーション",
+                deckPlayBody1: "Deck から札をめくる方法は、プレイヤーまたは実装者が選択するバリエーションルールであり、一つの方式には固定されません。",
+                deckPlayBody2: "アナログプレイでは、Deck の札をすべて表向きにして遊べます。このほか、Deck から1枚ずつ Opened へめくる方式、3枚または5枚まとめてめくる方式、その他の枚数を採用する方式があります。",
+                deckPlayBody3: "Hana Klo では、1枚ずつめくる方式が最も難しいバリエーションです。過去にめくった札の順番を記憶しながらプレイする必要があり、記憶力がより強く求められるためです。",
+                page6Number: "6ページ",
                 differencesTitle: "クロンダイクとの違い",
                 diffItem: "項目",
                 hanaKloColumn: "Hana Klo",
@@ -286,15 +370,23 @@
                 diffSlotRule: "Slots の格納ルール",
                 hanaSlotRule: "1月〜12月を格納",
                 klondikeSlotRule: "スーツ毎に1〜13を格納",
-                page5Number: "5ページ",
-                deadlockTitle: "デッドロック",
+                page7Number: "7ページ",
+                deadlockTitle: "デッドロック、手詰まり、Undo",
                 deadlockBody1: "通常のクロンダイクと同様、Hana Klo でもクリア不可能なパターン（デッドロック）が存在します。",
                 deadlockBody2: "具体的には、Rows に n 月が4枚あり、その下の裏返しのカードに n-1 月が4枚あるパターンはクリアできません。",
                 deadlockBody3: "アナログでプレイされる場合、デッドロックであることをつきとめた時点でゲーム成功と判断できます。",
                 deadlockBody4: "デジタルゲームで実装される場合、デッドロックはアルゴリズムによる回避（再シャッフル）などを推奨します。",
+                deadlockBody5: "初期配置などに起因するデッドロックと、プレイヤーの進行方法により発生する手詰まりは別の概念です。",
+                deadlockBody6: "プレイヤーの手順によって手詰まりになった場合は、Undo が認められます。Undo では直前の操作を1手ずつ元に戻し、必要な配置まで複数回使用できます。",
+                deadlockBody7: "アナログプレイでも Undo は認められます。ただし、過去の配置や操作をプレイヤー自身が記憶して復元する必要があるため、デジタル版より難度が高くなります。",
                 referencesTitle: "参考資料",
                 demoVideoLabel: "デモンストレーション動画",
-                implementationExampleLabel: "世界で最初のデジタルゲームの実装例"
+                implementationExampleLabel: "世界で最初のデジタルゲームの実装例",
+                revisionTitle: "改訂履歴",
+                revisionVersion: "update 2026.07.13",
+                revisionItem1: "Slots、Rows の連続移動、空の Row、裏向き札を表向きにする条件を明確化。",
+                revisionItem2: "Deck と Opened のバリエーションおよび1枚ずつめくる方式の難度を追加。",
+                revisionItem3: "初期配置のデッドロックと進行による手詰まりを区別し、Undo を追加。"
             }
         };
 
